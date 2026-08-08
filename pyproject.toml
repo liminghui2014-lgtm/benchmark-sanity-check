@@ -1,0 +1,13 @@
+[project]
+name = "benchmark-sanity-check"
+version = "0.1.0"
+description = "检查你的AI系统benchmark是否诚实 — 一个轻量Python工具包"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+bscheck = "benchmark_sanity.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
